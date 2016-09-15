@@ -115,6 +115,9 @@ Travis ist das CI/CD Tool, das automatisch die Tests ausführt und bei Erfolg di
 
 **[Produktionsumgebung](https://spielplanismaning.herokuapp.com)**
 
+**[API Doku](https://berniwittmann.github.io/spielplanismaning/)**
+Dokumentation der API Schnittstellen
+
 TODO Sammel-Email für Testumgebung
 
 
